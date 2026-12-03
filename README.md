@@ -19,10 +19,12 @@ else if (en) count <= count + 1;   // increments, wraps 1111 -> 0000
 else count <= count;                // holds present value
 
 ## Design / RTL Program
+<img width="1920" height="1080" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/d67ab3c7-befe-4379-8f35-d1755f441954" />
 
 
 
 ## Testbench Program
+<img width="1920" height="1080" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/d1ac805a-84f7-4ff5-bea5-ce81975ea883" />
 
 
 
@@ -88,28 +90,10 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
 ## Output
+<img width="1920" height="1080" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/f912769d-393d-4140-9cfe-a9c9f033f130" />
 
 
 
-## Viva-Voce Questions
-
-●	What is the difference between a synchronous counter and a ripple (asynchronous) counter?
-
-●	What is the modulus of this counter, and how is it related to the number of bits?
-
-●	What happens to the count value on overflow, and why is this called 'wrap-around'?
-
-●	What is the purpose of the enable (en) input, and what would happen if it were removed?
-
-●	How would you modify this design to create a down-counter?
-
-●	How would you modify this design to create an up/down counter with a direction control input?
-
-●	What is the difference between a synchronous and an asynchronous reset, and which one is used here?
-
-●	Why is a VCD file generated, and what does $dumpvars(0, tb) do?
-
-●	How would you extend this design to an 8-bit or a mod-10 (decade) counter?
 
 ## Result
 
